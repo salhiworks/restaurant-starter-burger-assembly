@@ -1,0 +1,108 @@
+{
+  "photos/hero.jpg": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+  ],
+  "photos/share.jpg": [],
+  "photos/standard.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/assembly.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/night-shift.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/green-chile.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/melt.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/crispy-chicken.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/garden-smash.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/combo.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/fries.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/onion-rings.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/cheese-curds.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/shake.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/lemonade.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/griddle.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/prep.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/room.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ]
+}

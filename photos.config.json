@@ -1,0 +1,255 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/burger-assembly (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real restaurant replaces them with its own.",
+ "photos": [
+  {
+   "name": "hero",
+   "master": "generated/hero",
+   "ratio": "4:5",
+   "width": 1600,
+   "widths": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+   ],
+   "avif": true,
+   "alt": "A cheeseburger taken apart in mid-air: bun, sauce, onion, pickles, two smashed patties with American cheese, and the toasted heel"
+  },
+  {
+   "name": "share",
+   "master": "generated/hero",
+   "ratio": "40:21",
+   "width": 1200,
+   "position": "centre",
+   "widths": [],
+   "alt": "A smash cheeseburger taken apart in mid-air on mustard yellow"
+  },
+  {
+   "name": "standard",
+   "master": "generated/standard",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "The Standard: one smashed patty with American cheese, pickles, white onion and orange sauce on a potato bun"
+  },
+  {
+   "name": "assembly",
+   "master": "generated/assembly",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "The Assembly: two smashed patties, two slices of American, griddled onions, pickles and shredded lettuce"
+  },
+  {
+   "name": "night-shift",
+   "master": "generated/night-shift",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "The Night Shift: bacon, dark onion jam, sharp cheddar and garlic aioli on a smashed patty"
+  },
+  {
+   "name": "green-chile",
+   "master": "generated/green-chile",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Green Chile: roasted green chiles, pepper jack and jalapeño mayo on a smashed patty"
+  },
+  {
+   "name": "melt",
+   "master": "generated/melt",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "The Melt cut in half: griddled rye, two patties, Swiss and slow-cooked onions"
+  },
+  {
+   "name": "crispy-chicken",
+   "master": "generated/crispy-chicken",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A crispy fried chicken thigh with pickles, slaw and a drizzle of hot honey on a potato bun"
+  },
+  {
+   "name": "garden-smash",
+   "master": "generated/garden-smash",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Garden Smash: a seared mushroom and black-bean patty with vegan cheese, pickles and red onion"
+  },
+  {
+   "name": "combo",
+   "master": "generated/combo",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A cheeseburger, crinkle fries in a paper boat and a glass of cola with ice"
+  },
+  {
+   "name": "fries",
+   "master": "generated/fries",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Golden crinkle-cut fries with flaky salt in a paper boat"
+  },
+  {
+   "name": "onion-rings",
+   "master": "generated/onion-rings",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A tall stack of thick battered onion rings"
+  },
+  {
+   "name": "cheese-curds",
+   "master": "generated/cheese-curds",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Fried white cheddar curds in a paper boat with a cup of spicy ranch"
+  },
+  {
+   "name": "shake",
+   "master": "generated/shake",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A vanilla custard shake in a fluted glass with whipped cream and a cherry"
+  },
+  {
+   "name": "lemonade",
+   "master": "generated/lemonade",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A tall glass of fresh lemonade with ice and a lemon wheel"
+  },
+  {
+   "name": "griddle",
+   "master": "generated/griddle",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "A steel press smashing a ball of beef flat on a seasoned flat-top, two patties browning beside it"
+  },
+  {
+   "name": "prep",
+   "master": "generated/prep",
+   "ratio": "4:5",
+   "width": 1200,
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "From above: pickles, sliced onion, sauce, cheese slices, toasted buns and fresh ground beef on a grey counter"
+  },
+  {
+   "name": "room",
+   "master": "generated/room",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "The counter in an old brick warehouse: grey terrazzo, a mustard steel edge, green stools and a pass into the kitchen"
+  }
+ ]
+}

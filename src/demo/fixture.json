@@ -1,0 +1,1722 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/Chicago",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 13,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 11,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 9,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 12,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 8,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "df796028-a243-45b9-9809-5ddc6fd7b1ae",
+        "name": "Burgers",
+        "items": [
+          {
+            "id": "284166a6-bae6-4dff-95cc-32c266f6bbd4",
+            "name": "The Standard",
+            "image": "photos/standard.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b2e505c8-23ac-48c3-b4ab-5244379217a1",
+              "ce5b23d3-8b2f-4832-bb09-a8718ffc7542",
+              "19dfeced-36bb-4819-a769-957906aeff3f",
+              "c278f0be-eeb9-4244-9157-a0005805354e"
+            ],
+            "variants": [
+              {
+                "id": "321093c8-fae6-4021-95ad-b9e4ee1b24f0",
+                "name": "Single",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "97448440-699e-44cb-be61-db4a81cb0e30",
+                "name": "Double",
+                "price": 1150,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "73eefc27-aba5-44bc-8de9-9cbe658b33b7",
+                "name": "Triple",
+                "price": 1425,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.483Z",
+            "categoryId": "df796028-a243-45b9-9809-5ddc6fd7b1ae",
+            "description": "American cheese, dill pickles, white onion and Assembly sauce. Start here.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c0c622ae-9cb8-48d3-b3d5-d8ba4441ed87",
+            "name": "The Assembly",
+            "image": "photos/assembly.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b2e505c8-23ac-48c3-b4ab-5244379217a1",
+              "ce5b23d3-8b2f-4832-bb09-a8718ffc7542",
+              "19dfeced-36bb-4819-a769-957906aeff3f",
+              "c278f0be-eeb9-4244-9157-a0005805354e"
+            ],
+            "variants": [
+              {
+                "id": "98881a02-6ddb-4dfb-9240-826abaf3a87d",
+                "name": "Double",
+                "price": 1275,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "47873b16-609e-410d-9364-68099ff589de",
+                "name": "Triple",
+                "price": 1550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.501Z",
+            "categoryId": "df796028-a243-45b9-9809-5ddc6fd7b1ae",
+            "description": "Two patties, two slices of American, griddled onions, pickles, shredded lettuce and a double swipe of sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4afcf9c7-8ed9-4df1-8e08-00737eda8ecb",
+            "name": "The Night Shift",
+            "image": "photos/night-shift.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "ce5b23d3-8b2f-4832-bb09-a8718ffc7542",
+              "19dfeced-36bb-4819-a769-957906aeff3f",
+              "c278f0be-eeb9-4244-9157-a0005805354e"
+            ],
+            "variants": [
+              {
+                "id": "d1de83bd-0db6-4121-8f77-5e7ce180ee3f",
+                "name": "Single",
+                "price": 1100,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "b1fe9b5a-f13c-4b12-84e2-c52b8c3a97e0",
+                "name": "Double",
+                "price": 1400,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.510Z",
+            "categoryId": "df796028-a243-45b9-9809-5ddc6fd7b1ae",
+            "description": "Thick-cut bacon, black-pepper onion jam, sharp cheddar and roasted garlic aioli.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "94e4c0da-64b7-4a78-9b18-5bba05515ac7",
+            "name": "Green Chile",
+            "image": "photos/green-chile.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "ce5b23d3-8b2f-4832-bb09-a8718ffc7542",
+              "19dfeced-36bb-4819-a769-957906aeff3f",
+              "c278f0be-eeb9-4244-9157-a0005805354e"
+            ],
+            "variants": [
+              {
+                "id": "1403d5e3-9f62-4b8c-84c4-ab64a384f81a",
+                "name": "Single",
+                "price": 1075,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "b593155b-7af7-4393-8e5b-b706b63e3aa1",
+                "name": "Double",
+                "price": 1375,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.518Z",
+            "categoryId": "df796028-a243-45b9-9809-5ddc6fd7b1ae",
+            "description": "Fire-roasted green chiles, pepper jack and jalapeño mayo. It bites back.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8b9e139d-93ca-41bd-a7ec-451bbbb74356",
+            "name": "The Melt",
+            "image": "photos/melt.jpg",
+            "price": 1325,
+            "visible": true,
+            "groupIds": [
+              "ce5b23d3-8b2f-4832-bb09-a8718ffc7542"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.529Z",
+            "categoryId": "df796028-a243-45b9-9809-5ddc6fd7b1ae",
+            "description": "Two patties on griddled rye with Swiss, slow-cooked onions and brown mustard.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T11:22:20.456Z",
+        "description": "Fresh chuck and brisket, smashed thin on a 500°F flat-top. Every burger comes on a toasted potato bun."
+      },
+      {
+        "id": "daa5eb46-2ee8-4ae5-a0b8-c62283ec1c4b",
+        "name": "Chicken & meatless",
+        "items": [
+          {
+            "id": "4c5ece0c-687a-478b-8d98-bb802675ee4a",
+            "name": "Crispy Chicken",
+            "image": "photos/crispy-chicken.jpg",
+            "price": 1250,
+            "visible": true,
+            "groupIds": [
+              "980c11b1-3ad8-452e-b33a-07a101c6fd0f",
+              "ce5b23d3-8b2f-4832-bb09-a8718ffc7542",
+              "19dfeced-36bb-4819-a769-957906aeff3f",
+              "c278f0be-eeb9-4244-9157-a0005805354e"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.536Z",
+            "categoryId": "daa5eb46-2ee8-4ae5-a0b8-c62283ec1c4b",
+            "description": "A buttermilk-brined thigh, fried hard, with pickles, slaw and mayo. Choose your heat.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5be3e63c-2a1a-4606-9f6c-1ea2e2099c98",
+            "name": "Garden Smash",
+            "image": "photos/garden-smash.jpg",
+            "price": 1175,
+            "visible": true,
+            "groupIds": [
+              "19dfeced-36bb-4819-a769-957906aeff3f"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.547Z",
+            "categoryId": "daa5eb46-2ee8-4ae5-a0b8-c62283ec1c4b",
+            "description": "A smashed mushroom and black-bean patty with vegan cheese, pickles, onion and vegan sauce on a vegan bun.",
+            "dietaryTags": [
+              "vegan",
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T11:22:20.462Z",
+        "description": "Same bun, same sauce, no beef."
+      },
+      {
+        "id": "de5119f1-9892-4459-a5dd-b5ce0806fbcd",
+        "name": "Combos",
+        "items": [
+          {
+            "id": "65597762-ead8-4bd5-82fe-f701bc1bd4be",
+            "name": "Burger combo",
+            "image": "photos/combo.jpg",
+            "price": 1550,
+            "visible": true,
+            "groupIds": [
+              "e9ad122b-440d-47a0-a416-f8a96dfc164c",
+              "40047247-b957-427d-99ae-0c47cbcc5101",
+              "c9fc6672-7601-4c43-87b7-bf1fc729a499",
+              "b2e505c8-23ac-48c3-b4ab-5244379217a1",
+              "19dfeced-36bb-4819-a769-957906aeff3f"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.556Z",
+            "categoryId": "de5119f1-9892-4459-a5dd-b5ce0806fbcd",
+            "description": "Any burger, crinkle fries or another side, and a drink. Upgrades are priced as you choose them.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "04e77814-9efb-4d48-984b-42f278f00acc",
+            "name": "Two-burger box",
+            "image": null,
+            "price": 3200,
+            "visible": true,
+            "groupIds": [
+              "fa4cc25e-3e45-4adf-9a52-4a82d27bab23"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.564Z",
+            "categoryId": "de5119f1-9892-4459-a5dd-b5ce0806fbcd",
+            "description": "Two Standard doubles, a large crinkle fries to share and two fountain sodas.",
+            "dietaryTags": [],
+            "maxQuantity": 5,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4b8f6508-25da-4994-b2d2-a0a9da8e5d73",
+            "name": "Kids’ meal",
+            "image": null,
+            "price": 875,
+            "visible": true,
+            "groupIds": [
+              "53ee459d-b1d5-4be5-a829-9feb477d56f6"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.572Z",
+            "categoryId": "de5119f1-9892-4459-a5dd-b5ce0806fbcd",
+            "description": "A small main, small fries and an apple juice. For ages ten and under.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T11:22:20.466Z",
+        "description": "A burger, a side and a drink, for less than ordering them one by one."
+      },
+      {
+        "id": "4d211b3f-eee4-4d60-827e-2513d86a761e",
+        "name": "Sides",
+        "items": [
+          {
+            "id": "3801e7a5-5c59-4cbc-86c7-b4efcf95a175",
+            "name": "Crinkle fries",
+            "image": "photos/fries.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "fa4cc25e-3e45-4adf-9a52-4a82d27bab23"
+            ],
+            "variants": [
+              {
+                "id": "d383f3ea-87fd-4fb0-b0d9-514d8a37e7a8",
+                "name": "Regular",
+                "price": 425,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "f10cad26-b9f0-44a0-85e2-3cc45a7ed13c",
+                "name": "Large",
+                "price": 575,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.580Z",
+            "categoryId": "4d211b3f-eee4-4d60-827e-2513d86a761e",
+            "description": "Skin-on Idaho potatoes, crinkle-cut, salted the second they leave the fryer.",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8ab8bc2f-97a9-4377-87b9-52944afc74c7",
+            "name": "Onion rings",
+            "image": "photos/onion-rings.jpg",
+            "price": 625,
+            "visible": true,
+            "groupIds": [
+              "fa4cc25e-3e45-4adf-9a52-4a82d27bab23"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.588Z",
+            "categoryId": "4d211b3f-eee4-4d60-827e-2513d86a761e",
+            "description": "Thick sweet-onion rings in a crackly beer-free batter.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "10e48726-6179-4b16-870f-d70d912b5e4a",
+            "name": "Wisconsin cheese curds",
+            "image": "photos/cheese-curds.jpg",
+            "price": 750,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-21T11:22:20.711Z",
+            "categoryId": "4d211b3f-eee4-4d60-827e-2513d86a761e",
+            "description": "Squeaky white cheddar curds, lightly battered, with spicy ranch.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0a6af03e-f07e-46b9-8c45-fbae92a7012b",
+            "name": "Pickle-brine slaw",
+            "image": null,
+            "price": 375,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.601Z",
+            "categoryId": "4d211b3f-eee4-4d60-827e-2513d86a761e",
+            "description": "Cabbage and carrot in our pickle brine with dill. Cold and sharp.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T11:22:20.472Z",
+        "description": "Fried in beef tallow, except the slaw. Ask for vegetable oil and we fry yours separately."
+      },
+      {
+        "id": "ce328d89-0470-4b75-894d-898522fbc00e",
+        "name": "Shakes & drinks",
+        "items": [
+          {
+            "id": "97cc0051-38f8-4c83-bd5e-c0874df239c1",
+            "name": "Custard shake",
+            "image": "photos/shake.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "39def4bf-0a38-4e4f-a7c5-e5d84bf54742"
+            ],
+            "variants": [
+              {
+                "id": "411ea5ec-03a3-473c-9567-1145e12ab215",
+                "name": "12 oz",
+                "price": 675,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ea144cf7-982b-46de-9a6b-d33e3235c512",
+                "name": "16 oz",
+                "price": 825,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.608Z",
+            "categoryId": "ce328d89-0470-4b75-894d-898522fbc00e",
+            "description": "Thick enough for a spoon. Whipped cream on request.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "239ecba6-ea74-4705-99cf-e28d6d6d5020",
+            "name": "Fresh lemonade",
+            "image": "photos/lemonade.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "61d42d8f-3d5b-40bc-9676-ea96c9fecf0b",
+                "name": "Regular",
+                "price": 425,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "67079870-8b25-4ca2-a6ee-c3b6dab39873",
+                "name": "Large",
+                "price": 550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.615Z",
+            "categoryId": "ce328d89-0470-4b75-894d-898522fbc00e",
+            "description": "Squeezed every morning, sweetened lightly.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "71a3d491-fe4e-44b7-b529-9e60ba43c785",
+            "name": "Fountain soda",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "30d31796-1747-4e55-a5ae-fbe410de1aa1"
+            ],
+            "variants": [
+              {
+                "id": "a6b0bb44-a939-406e-b7d7-486a6b567eb6",
+                "name": "Regular",
+                "price": 299,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e6afe696-398b-4fa8-b732-7b844053a34e",
+                "name": "Large",
+                "price": 399,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.623Z",
+            "categoryId": "ce328d89-0470-4b75-894d-898522fbc00e",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "77a4f6ab-9613-4367-af82-f6dfb0e95044",
+            "name": "Cold brew",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.632Z",
+            "categoryId": "ce328d89-0470-4b75-894d-898522fbc00e",
+            "description": "Black, over ice.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ceaad9d5-89bf-4c80-bb3c-b7c5cb16dd40",
+            "name": "Bottled water",
+            "image": null,
+            "price": 250,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T11:22:20.640Z",
+            "categoryId": "ce328d89-0470-4b75-894d-898522fbc00e",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T11:22:20.477Z",
+        "description": "Shakes are spun to order with frozen custard."
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 1,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-22T06:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "ce5b23d3-8b2f-4832-bb09-a8718ffc7542",
+        "max": 4,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "fd61e645-c0c3-4b8f-bd4d-2d9f33613664",
+            "name": "Bacon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9173e8d8-2708-4d6c-877d-dd7d8d0069a5",
+            "name": "Fried egg",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 175,
+            "availableAgainAt": null
+          },
+          {
+            "id": "92e6c578-ccfa-4c49-9794-654fa9170b61",
+            "name": "Griddled onions",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1f589484-a186-465c-8cef-5e412d7589e1",
+            "name": "Pickled jalapeños",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0d4ce429-1c56-4a3d-9d4c-fcfefc0150dc",
+            "name": "Avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 225,
+            "availableAgainAt": null
+          },
+          {
+            "id": "44bd4269-086f-43b4-a0c7-d4495b80b788",
+            "name": "Extra slice of cheese",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "36364eca-7263-4efb-b35b-0de0a896dfd8",
+            "name": "Extra Assembly sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.391Z",
+        "description": "Up to four."
+      },
+      {
+        "id": "c278f0be-eeb9-4244-9157-a0005805354e",
+        "max": 1,
+        "min": 1,
+        "name": "Bun",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "1c703d83-c5ea-4bac-ad09-7b7a8d981a84",
+            "name": "Potato bun",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b13b5c70-0a85-47c5-849b-7900ddf03ecb",
+            "name": "Gluten-free bun",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "bb5081ed-dc9e-405c-aa57-015b62cd2857",
+            "name": "Lettuce wrap",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.384Z",
+        "description": "Gluten-free buns are toasted on the same griddle."
+      },
+      {
+        "id": "b2e505c8-23ac-48c3-b4ab-5244379217a1",
+        "max": 1,
+        "min": 1,
+        "name": "Cheese",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "3308de8f-c964-4daf-82a8-e706dc7b5e43",
+            "name": "American",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5460eb52-aef0-4832-b68d-6fbe7fd678b4",
+            "name": "Sharp cheddar",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "323bc341-f7e9-4118-b47c-93f422092012",
+            "name": "Swiss",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b1abe2bb-7281-48ef-aff6-aa16cde3c271",
+            "name": "Pepper jack",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d504e0e3-647e-4b7d-a863-fae243c22e4a",
+            "name": "No cheese",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.374Z",
+        "description": ""
+      },
+      {
+        "id": "fa4cc25e-3e45-4adf-9a52-4a82d27bab23",
+        "max": 2,
+        "min": 0,
+        "name": "Dips",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "3d76c153-dc0b-4364-9923-4702eb9917a7",
+            "name": "Assembly sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5ce8c60e-b0b2-440e-ab42-1b21d33ab468",
+            "name": "Spicy ranch",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "791c2dc3-4fa2-4808-afee-7533f8b1c0a0",
+            "name": "Honey mustard",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7705e8f3-cd45-49cc-9868-81e7ea860f30",
+            "name": "Ketchup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.412Z",
+        "description": "Up to two."
+      },
+      {
+        "id": "30d31796-1747-4e55-a5ae-fbe410de1aa1",
+        "max": 1,
+        "min": 1,
+        "name": "Flavor",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "35f1b870-ecc0-4bec-820e-88029ccf035c",
+            "name": "Cola",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "296c28d0-a386-4bd7-96d7-ced3e4aa38cf",
+            "name": "Diet cola",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3be1524c-8338-464f-99db-337f68b147f0",
+            "name": "Lemon-lime",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "12d02d15-9df8-4879-a62c-8ec47e0de2ce",
+            "name": "Root beer",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.425Z",
+        "description": ""
+      },
+      {
+        "id": "39def4bf-0a38-4e4f-a7c5-e5d84bf54742",
+        "max": 1,
+        "min": 1,
+        "name": "Flavor",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "c867bbd5-81a6-49cf-8153-014eaee1cca8",
+            "name": "Vanilla bean",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "24725816-cdff-4b5f-8f5d-5f518e4e71be",
+            "name": "Chocolate malt",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8b1c8091-8fad-4ddb-a665-82d6328236de",
+            "name": "Strawberry",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "57e9cb64-255b-49a3-914c-91b1866f5330",
+            "name": "Salted caramel",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.419Z",
+        "description": ""
+      },
+      {
+        "id": "980c11b1-3ad8-452e-b33a-07a101c6fd0f",
+        "max": 1,
+        "min": 1,
+        "name": "Heat",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "a7533ed4-323e-4b59-9242-c22c60715128",
+            "name": "Plain",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3965f287-1a94-47b2-bf49-6c31b727bfc4",
+            "name": "Hot honey",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "09d3793c-b47b-499d-9d10-4654b718dcdb",
+            "name": "Nashville hot",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.406Z",
+        "description": ""
+      },
+      {
+        "id": "19dfeced-36bb-4819-a769-957906aeff3f",
+        "max": 4,
+        "min": 0,
+        "name": "Leave off",
+        "usedBy": 7,
+        "options": [
+          {
+            "id": "f01754d2-4ed4-4451-970d-f33d39086d33",
+            "name": "No pickles",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "79c13325-7b9d-47a4-adcc-3abee5261401",
+            "name": "No onion",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e93d5607-dcd2-4744-953a-95eacd817b91",
+            "name": "No sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c7e9acce-c4d4-4042-8c69-6bdf0dedb0b6",
+            "name": "No lettuce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.398Z",
+        "description": ""
+      },
+      {
+        "id": "53ee459d-b1d5-4be5-a829-9feb477d56f6",
+        "max": 1,
+        "min": 1,
+        "name": "The main",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "ea34ecc9-ea7d-4487-91f2-b7abbd907c53",
+            "name": "Single hamburger",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "38c31289-e268-432b-9391-96979e4925c6",
+            "name": "Single cheeseburger",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "dcd8b55b-7fad-4803-9f3e-995cec0c8fc5",
+            "name": "Chicken tenders (3)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.450Z",
+        "description": ""
+      },
+      {
+        "id": "e9ad122b-440d-47a0-a416-f8a96dfc164c",
+        "max": 1,
+        "min": 1,
+        "name": "Your burger",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "ce8d5f6c-a632-4763-8d3f-4fa3e6b74ebc",
+            "name": "The Standard, single",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5ecdbf5c-5ffb-42b8-93aa-0e95f3c4df16",
+            "name": "The Standard, double",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6f0d8ead-f773-4ef3-85a4-84caf1f2ae0c",
+            "name": "The Assembly",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 425,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9a819ede-b5f7-49a8-a8ba-59e6a99728a5",
+            "name": "The Night Shift",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 350,
+            "availableAgainAt": null
+          },
+          {
+            "id": "38eeee67-e5c3-4a51-8b19-1578f7be6e2b",
+            "name": "Green Chile",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4b875747-d66f-46a6-b02f-9fedf3a48f2b",
+            "name": "Crispy Chicken",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 350,
+            "availableAgainAt": null
+          },
+          {
+            "id": "76efe4fa-e296-4e9b-a67c-7d54d2a30632",
+            "name": "Garden Smash",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 275,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.431Z",
+        "description": ""
+      },
+      {
+        "id": "c9fc6672-7601-4c43-87b7-bf1fc729a499",
+        "max": 1,
+        "min": 1,
+        "name": "Your drink",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "85ff882b-a411-46dc-97f8-94359d47b9ac",
+            "name": "Fountain soda",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b50df469-480e-4619-bea6-97b69869d1a7",
+            "name": "Fresh lemonade",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9bfcdf64-5d4f-4f9f-a89e-96bbd39573b5",
+            "name": "Shake, 12 oz",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 350,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.444Z",
+        "description": ""
+      },
+      {
+        "id": "40047247-b957-427d-99ae-0c47cbcc5101",
+        "max": 1,
+        "min": 1,
+        "name": "Your side",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "4a87b5f0-aa26-4adb-b313-3d3ea81859f8",
+            "name": "Crinkle fries",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "765a1936-4658-4b8c-8305-809fad0278e5",
+            "name": "Onion rings",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a49c25d1-e190-4f13-a393-7615fda0df65",
+            "name": "Pickle-brine slaw",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.439Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Assembly Burger Co.",
+    "phone": "+13125550176",
+    "email": "hello@assembly-burger.example",
+    "addressLine1": "906 W. Kinzie Yard",
+    "addressLine2": null,
+    "locality": "Chicago",
+    "region": "IL",
+    "postcode": "60642",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Chicago",
+    "taxMode": "exclusive",
+    "taxRatePpm": 117500,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 12,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 35,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "11:00",
+          "closes": "22:00",
+          "weekday": 1
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:00",
+          "weekday": 2
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:00",
+          "weekday": 3
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:00",
+          "weekday": 4
+        },
+        {
+          "opens": "11:00",
+          "closes": "23:30",
+          "weekday": 5
+        },
+        {
+          "opens": "11:00",
+          "closes": "23:30",
+          "weekday": 6
+        },
+        {
+          "opens": "11:30",
+          "closes": "21:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "f2584357-1dd4-4edb-a2a2-b47b5d0af660",
+        "fee": 299,
+        "name": "West Loop",
+        "active": true,
+        "minimum": 1500,
+        "freeOver": 4000,
+        "postcodes": [],
+        "updatedAt": "2026-12-21T11:22:20.328Z"
+      },
+      {
+        "id": "a2cb1dc5-eddf-454d-8d60-4e070c60596a",
+        "fee": 349,
+        "name": "Ukrainian Village",
+        "active": true,
+        "minimum": 1800,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "60622"
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.336Z"
+      },
+      {
+        "id": "8ab3a227-6b4b-4dd3-85a2-1f535ed3e2fb",
+        "fee": 499,
+        "name": "Logan Square",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "60647"
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.344Z"
+      },
+      {
+        "id": "f466d3d2-6923-43db-bb1c-eb342135fc8d",
+        "fee": 549,
+        "name": "Pilsen",
+        "active": false,
+        "minimum": 3000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "60608"
+          }
+        ],
+        "updatedAt": "2026-12-21T11:22:20.350Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

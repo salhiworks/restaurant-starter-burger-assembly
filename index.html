@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Assembly Burger Co. — Smash burgers on Kinzie Yard, Chicago</title>
+    <meta name="description" content="Smash burgers, griddled to order on Kinzie Yard in Chicago's West Loop. Order online for pickup or delivery.">
+    <meta name="theme-color" content="#fab808">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Assembly Burger Co.">
+    <meta property="og:title" content="Assembly Burger Co. — smashed thin, stacked right">
+    <meta property="og:description" content="Smash burgers griddled to order on Kinzie Yard, Chicago. Order online for pickup or delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A double smash burger taken apart layer by layer on a mustard-yellow background">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The burger taken apart at the top of the home page is the largest picture: fetch it first. -->
+    <link rel="preload" as="image" type="image/avif" href="/photos/hero.960w.avif" imagesrcset="/photos/hero.480w.avif 480w, /photos/hero.720w.avif 720w, /photos/hero.960w.avif 960w, /photos/hero.1280w.avif 1280w, /photos/hero.1600w.avif 1600w" imagesizes="(min-width: 1600px) 560px, (min-width: 960px) 35vw, (min-width: 760px) 380px, 50vw" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Assembly Burger Co.",
+        "servesCuisine": ["Burgers", "American"],
+        "telephone": "+1-312-555-0176",
+        "email": "hello@assembly-burger.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "906 W. Kinzie Yard",
+          "addressLocality": "Chicago",
+          "addressRegion": "IL",
+          "postalCode": "60642",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/#menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
