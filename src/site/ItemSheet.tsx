@@ -15,6 +15,8 @@ export function ItemSheet({ item, menu: m, onClose }: { item: MenuItem; menu: Me
   const ref = useRef<HTMLDialogElement>(null);
   const sel = useItemSelection(item);
   const [attempt, setAttempt] = useState(0);
+  // Once the choices scroll, a quiet band holds the close button so it never sits on an option.
+  const [scrolled, setScrolled] = useState(false);
   const added = useRef(false);
   useEffect(() => { ref.current?.showModal(); }, []);
   // After a refused "Add", bring the first problem into view and give it focus.
@@ -38,12 +40,13 @@ export function ItemSheet({ item, menu: m, onClose }: { item: MenuItem; menu: Me
   const pic = path ? picture({ path }) : null;
   const total = sel.unitEstimate !== null ? sel.unitEstimate * sel.quantity : null;
   return (
-    <dialog ref={ref} className={`drawer sheet ${pic ? 'has-photo' : 'no-photo'}`} aria-labelledby="sheet-title"
+    <dialog ref={ref} className={`drawer sheet ${pic ? 'has-photo' : 'no-photo'}${scrolled ? ' is-scrolled' : ''}`} aria-labelledby="sheet-title"
       onClose={() => onClose(added.current ? item.name : null)}
       onClick={(e) => { if (e.target === e.currentTarget) ref.current?.close(); }}>
       <form className="panel" method="dialog" onSubmit={(e) => { e.preventDefault(); add(); }} noValidate>
+        <span className="sheet-band" aria-hidden="true" />
         <CloseButton className="sheet-close" onClick={() => ref.current?.close()} />
-        <div className="panel-scroll">
+        <div className="panel-scroll" onScroll={(e) => setScrolled(e.currentTarget.scrollTop > 8)}>
           <div className={pic ? 'sheet-photo' : 'sheet-photo sheet-photo--none'}>
             {pic && <img src={pic.src} srcSet={pic.srcSet} sizes="(min-width: 1100px) 680px, (min-width: 720px) 560px, 100vw" alt="" width={1440} height={1440} />}
           </div>
