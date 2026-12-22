@@ -78,7 +78,55 @@ try {
   await call('restaurant_admin_save_payment_methods', { p_methods: [{ code: 'cash', enabled: true, pickup: true, delivery: true }, { code: 'card_in_person', enabled: true, pickup: true, delivery: true }] });
 
   // ---- Option groups --------------------------------------------------------
-  const group = async (g) => (await call('restaurant_admin_save_modifier_group', { p_group: g })).id;
+  // What an option brings into a dish. Every dish that offers it says "may contain",
+  // so a choice never adds an allergen the page did not mention.
+  const BRINGS = {
+    'American': ['milk'],
+    'Assembly sauce': ['eggs', 'soybeans'],
+    'Chicken tenders (3)': ['gluten', 'eggs', 'milk'],
+    'Chocolate malt': ['gluten', 'eggs', 'milk'],
+    'Crispy Chicken': ['gluten', 'eggs', 'soybeans', 'milk', 'sesame'],
+    'Extra Assembly sauce': ['eggs', 'soybeans'],
+    'Extra slice of cheese': ['milk'],
+    'Fried egg': ['eggs'],
+    'Garden Smash': ['gluten', 'soybeans'],
+    'Green Chile': ['gluten', 'eggs', 'soybeans', 'milk', 'sesame'],
+    'Honey mustard': ['eggs', 'mustard'],
+    'Onion rings': ['gluten', 'eggs', 'milk'],
+    'Pepper jack': ['milk'],
+    'Potato bun': ['gluten', 'eggs', 'soybeans', 'milk'],
+    'Salted caramel': ['eggs', 'milk'],
+    'Shake, 12 oz': ['gluten', 'eggs', 'milk', 'nuts'],
+    'Sharp cheddar': ['milk'],
+    'Single cheeseburger': ['gluten', 'eggs', 'soybeans', 'milk'],
+    'Single hamburger': ['gluten', 'eggs', 'soybeans', 'milk'],
+    'Spicy ranch': ['eggs', 'milk'],
+    'Strawberry': ['eggs', 'milk'],
+    'Swiss': ['milk'],
+    'The Assembly': ['gluten', 'eggs', 'soybeans', 'milk', 'sesame'],
+    'The Night Shift': ['gluten', 'eggs', 'soybeans', 'milk', 'sesame'],
+    'The Standard, double': ['gluten', 'eggs', 'soybeans', 'milk', 'sesame'],
+    'The Standard, single': ['gluten', 'eggs', 'soybeans', 'milk', 'sesame'],
+    'Vanilla bean': ['eggs', 'milk'],
+  };
+  const broughtBy = new Map();
+  const group = async (g) => {
+    const { id } = await call('restaurant_admin_save_modifier_group', { p_group: g });
+    broughtBy.set(id, g.options.flatMap((x) => BRINGS[x.name] ?? []));
+    return id;
+  };
+  const withOptions = (i) => {
+    if (!i.allergens) return i;
+    const stated = new Set(i.allergens.map((x) => x.code));
+    const added = [...new Set((i.groupIds ?? []).flatMap((id) => broughtBy.get(id) ?? []))].filter((code) => !stated.has(code));
+    // A dish is not called gluten-free or dairy-free when one of its own options is not.
+    const off = [added.includes('gluten') && 'gluten_free', added.includes('milk') && 'dairy_free'];
+    return {
+      ...i,
+      allergens: [...i.allergens, ...added.map((code) => ({ code, level: 'may_contain' }))],
+      ...(i.dietaryTags ? { dietaryTags: i.dietaryTags.filter((tag) => !off.includes(tag)) } : {}),
+    };
+  };
   const o = (name, priceDelta = 0, isDefault = false) => ({ name, priceDelta, isDefault });
   const cheese = await group({ name: 'Cheese', min: 1, max: 1, options: [o('American', 0, true), o('Sharp cheddar', 50), o('Swiss', 50), o('Pepper jack', 50), o('No cheese')] });
   const bun = await group({ name: 'Bun', description: 'Gluten-free buns are toasted on the same griddle.', min: 1, max: 1, options: [o('Potato bun', 0, true), o('Gluten-free bun', 150), o('Lettuce wrap')] });
@@ -104,7 +152,7 @@ try {
   const A = (codes, may = []) => ({ allergenInfo: 'provided', allergens: [...codes.map((code) => ({ code, level: 'contains' })), ...may.map((code) => ({ code, level: 'may_contain' }))] });
   const v = (name, price) => ({ name, price });
   const ids = {};
-  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...i } })).id; return ids[i.name]; };
+  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...withOptions(i) } })).id; return ids[i.name]; };
   const BUN = ['gluten', 'milk', 'eggs', 'soybeans'];
   await item({ categoryId: burgers, name: 'The Standard', description: 'American cheese, dill pickles, white onion and Assembly sauce. Start here.', variants: [v('Single', 850), v('Double', 1150), v('Triple', 1425)], groupIds: [cheese, extras, hold, bun], ...A(BUN, ['sesame']), maxQuantity: 10 });
   await item({ categoryId: burgers, name: 'The Assembly', description: 'Two patties, two slices of American, griddled onions, pickles, shredded lettuce and a double swipe of sauce.', variants: [v('Double', 1275), v('Triple', 1550)], groupIds: [cheese, extras, hold, bun], ...A(BUN, ['sesame']), maxQuantity: 10 });

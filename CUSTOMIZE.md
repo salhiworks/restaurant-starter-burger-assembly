@@ -9,6 +9,9 @@ code. A few things are set once in the files, before the first deploy.
   sold out, opening and ordering hours, closures, delivery areas, payment
   methods, tax, pausing orders.** The website shows them as the dashboard
   sets them.
+- **Allergens** are set per item. An item should list everything its choices can
+  bring too (a milk, a dip, an extra, a bread), as "may contain" when it depends
+  on the choice. The demo's menu is fictional: enter what your own recipes hold.
 - **Menu pictures:** add a photograph of your own to each item in the Menu
   section. An item without one is listed as a plain row, which looks
   intended: no empty frames.
