@@ -23,7 +23,7 @@
   "dependencies": {
     "@fontsource-variable/big-shoulders": "5.3.1",
     "@fontsource-variable/public-sans": "5.3.1",
-    "@profitstudio/restaurant-engine": "1.0.0-beta.1",
+    "@profitstudio/restaurant-engine": "1.0.0-beta.2",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
